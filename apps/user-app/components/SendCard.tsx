@@ -11,7 +11,8 @@ export function SendCard() {
     const [amount, setAmount] = useState("");
 
     return <div className="h-[90vh]">
-        <Center>
+      <Center>
+        changed something here tooo
             <Card title="Send">
                 <div className="min-w-72 pt-2">
                     <TextInput placeholder={"Number"} label="Number" onChange={(value) => {

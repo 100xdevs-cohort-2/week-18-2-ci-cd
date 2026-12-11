@@ -9,7 +9,8 @@ export const BalanceCard = ({amount, locked}: {
             <div>
                 Unlocked balance
             </div>
-            <div>
+        <div>
+          changed soething here too
                 {amount / 100} INR
             </div>
         </div>
