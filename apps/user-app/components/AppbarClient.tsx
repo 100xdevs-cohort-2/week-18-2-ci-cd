@@ -10,6 +10,7 @@ export function AppbarClient() {
   return (
     <div>
       changed something here
+      changed something again
       <Appbar onSignin={signIn} onSignout={async () => {
         await signOut()
         router.push("/api/auth/signin")
